@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Private data and generated artifacts
+data/
+outputs/
+models/
+*.csv
+*.xlsx
+*.xls
+*.pptx
+*.pdf
+*.html
+*.ipynb
+
+# Raw delimited exports should stay local.
+data/**/*.txt

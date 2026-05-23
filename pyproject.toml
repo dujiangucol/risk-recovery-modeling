@@ -1,0 +1,14 @@
+[project]
+name = "risk-recovery-modeling"
+version = "0.1.0"
+description = "Risk recovery modeling and constrained call-allocation optimization."
+requires-python = ">=3.10"
+dependencies = [
+  "pandas",
+  "numpy",
+  "xgboost",
+  "scipy",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

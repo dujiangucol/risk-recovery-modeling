@@ -1,0 +1,80 @@
+{
+  "experiment_name": "champion_challenger_xgb",
+  "probability_candidates": [
+    {
+      "name": "balanced_depth3",
+      "rounds": 250,
+      "params": {
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "eta": 0.04,
+        "max_depth": 3,
+        "min_child_weight": 20,
+        "subsample": 0.75,
+        "colsample_bytree": 0.85,
+        "lambda": 1.0
+      }
+    },
+    {
+      "name": "regularized_depth4",
+      "rounds": 300,
+      "params": {
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "eta": 0.03,
+        "max_depth": 4,
+        "min_child_weight": 30,
+        "subsample": 0.7,
+        "colsample_bytree": 0.8,
+        "gamma": 1.0,
+        "lambda": 2.0
+      }
+    },
+    {
+      "name": "conservative_depth2",
+      "rounds": 200,
+      "params": {
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "eta": 0.05,
+        "max_depth": 2,
+        "min_child_weight": 15,
+        "subsample": 0.8,
+        "colsample_bytree": 0.9,
+        "lambda": 1.5
+      }
+    }
+  ],
+  "liquidity_candidates": [
+    {
+      "name": "balanced_depth4",
+      "rounds": 350,
+      "params": {
+        "objective": "reg:squarederror",
+        "eval_metric": "rmse",
+        "eta": 0.04,
+        "max_depth": 4,
+        "min_child_weight": 20,
+        "subsample": 0.75,
+        "colsample_bytree": 0.85,
+        "lambda": 0.8
+      }
+    },
+    {
+      "name": "regularized_depth3",
+      "rounds": 300,
+      "params": {
+        "objective": "reg:squarederror",
+        "eval_metric": "rmse",
+        "eta": 0.04,
+        "max_depth": 3,
+        "min_child_weight": 30,
+        "subsample": 0.75,
+        "colsample_bytree": 0.8,
+        "gamma": 0.5,
+        "lambda": 1.5
+      }
+    }
+  ]
+}
+

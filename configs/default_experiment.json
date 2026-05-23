@@ -1,0 +1,59 @@
+{
+  "experiment_name": "risk_recovery_default",
+  "random_seed": 42,
+  "train": {
+    "validation_fraction": 0.25,
+    "probability_rounds": 200,
+    "liquidity_rounds": 300,
+    "probability_params": {
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "eta": 0.05,
+      "max_depth": 3,
+      "min_child_weight": 20,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8
+    },
+    "liquidity_params": {
+      "objective": "reg:squarederror",
+      "eval_metric": "rmse",
+      "eta": 0.05,
+      "max_depth": 4,
+      "min_child_weight": 20,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "lambda": 0.5
+    }
+  },
+  "optimization": {
+    "budget": 200278,
+    "max_calls": 30,
+    "min_calls": 1,
+    "training_min_calls": 6,
+    "chunksize": 500000,
+    "probability_rounds": 200,
+    "liquidity_rounds": 300,
+    "probability_params": {
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "eta": 0.05,
+      "max_depth": 3,
+      "min_child_weight": 20,
+      "subsample": 0.6,
+      "colsample_bytree": 0.8,
+      "gamma": 2
+    },
+    "liquidity_params": {
+      "objective": "reg:squarederror",
+      "eval_metric": "rmse",
+      "eta": 0.05,
+      "max_depth": 4,
+      "min_child_weight": 10,
+      "subsample": 0.6,
+      "colsample_bytree": 0.8,
+      "gamma": 0.5,
+      "lambda": 0.5
+    }
+  }
+}
+
